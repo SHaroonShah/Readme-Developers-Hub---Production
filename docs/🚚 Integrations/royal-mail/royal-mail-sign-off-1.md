@@ -17,7 +17,7 @@ Use the Sandbox to test your Royal Mail integration before you start shipping in
 
 ## Tracked High Volume (THV) customers
 
-If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox Test Pack before moving to Production. Use your Royal Mail Sandbox Shipping Account and perform the following steps to complete your Sandbox Test Pack.
+If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox Test Pack before moving to Production. Use your Royal Mail Sandbox Shipping Account and perform the following steps to complete your Sandbox Test Pack requirements.
 
 <Callout icon="🚧" theme="warn">
   ### _Important_
@@ -36,10 +36,10 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
 
   <br />
 
-  <ToggleListItem title="2. Manifest your test shipments"> 
+  <ToggleListItem title="2. Manifest test shipments"> 
 <br/>
 
-    Use the Manifest Shipments API to manifest your test shipments. Include the Royal Mail Sales Order Summary in your Test Pack.
+    Use the Manifest Shipments API to manifest your test shipments and include the Royal Mail Sales Order Summary in your Test Pack.
 
     ***
   </ToggleListItem>
@@ -49,7 +49,7 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
   <ToggleListItem title="3. Gather API request and response examples"> 
 <br />
 
-    Include one example request and one example response for each of these operations:
+    Include one example request and one example response for each of the following operations:
 
     - Create Shipment
     - Manifest Shipments
@@ -59,7 +59,7 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
 
   <br />
 
-  <ToggleListItem title="4. Print your test labels"> 
+  <ToggleListItem title="4. Print test labels"> 
 <br />
 
     Print your test labels using your production printer. Include an image or scan of the printed labels in your Test Pack for initial approval.
@@ -69,10 +69,10 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
 
   <br />
 
-  <ToggleListItem title="5. Submit your Test Pack"> 
+  <ToggleListItem title="5. Submit Test Pack"> 
 <br />
 
-    Email your completed Test Pack to [onboarding@intersoft.co.uk](mailto:onboarding@intersoft.co.uk) for review.
+    Once you have completed all the steps and requirements,  email your Test Pack to [onboarding@intersoft.co.uk](mailto:onboarding@intersoft.co.uk) for review.
   </ToggleListItem>
 </ToggleList>
 
