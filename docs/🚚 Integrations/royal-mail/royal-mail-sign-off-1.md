@@ -26,7 +26,7 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
 </Callout>
 
 <ToggleList>
-  <ToggleListItem title="1. Create test labels">
+  <ToggleListItem title="1. Create test labels"> <br />
     Create at least three test labels in SAPIENT using your Sandbox Shipping Account and the Royal Mail service you are testing. Use different destination details and a different weight for each label.
 
     ***
@@ -34,7 +34,7 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
 
   <br />
 
-  <ToggleListItem title="2. Manifest your test shipments">
+  <ToggleListItem title="2. Manifest your test shipments"> <br/>
     Use the Manifest Shipments API to manifest your test shipments. Include the Royal Mail Sales Order Summary in your Test Pack.
 
     ***
@@ -42,7 +42,7 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
 
   <br />
 
-  <ToggleListItem title="3. Gather API request and response examples">
+  <ToggleListItem title="3. Gather API request and response examples"> <br />
     Include one example request and one example response for each of these operations:
 
     - Create Shipment
@@ -53,7 +53,7 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
 
   <br />
 
-  <ToggleListItem title="4. Print your test labels">
+  <ToggleListItem title="4. Print your test labels"> <br />
     Print your test labels using your production printer. Include an image or scan of the printed labels in your Test Pack for initial approval.
 
     ***
@@ -61,7 +61,7 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
 
   <br />
 
-  <ToggleListItem title="5. Submit your Test Pack">
+  <ToggleListItem title="5. Submit your Test Pack"> <br />
     Email your completed Test Pack to [onboarding@intersoft.co.uk](mailto:onboarding@intersoft.co.uk) for review.
   </ToggleListItem>
 </ToggleList>
