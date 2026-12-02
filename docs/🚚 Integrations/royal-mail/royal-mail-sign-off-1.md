@@ -26,7 +26,9 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
 </Callout>
 
 <ToggleList>
-  <ToggleListItem title="1. Create test labels"> <br />
+  <ToggleListItem title="1. Create test labels"> 
+<br />
+
     Create at least three test labels in SAPIENT using your Sandbox Shipping Account and the Royal Mail service you are testing. Use different destination details and a different weight for each label.
 
     ***
