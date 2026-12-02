@@ -22,7 +22,7 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
 <Callout icon="🚧" theme="warn">
   ### _Important_
 
-  Before you submit your Test Pack, confirm that your integration complies with the application programming interface (API) rate limits.
+  _Before you submit your Test Pack, make sure your integration complies with our&#x20;_[_API rate limits_](https://docs.intersoftsapient.net/docs/api-rate-limiting)_._
 </Callout>
 
 <ToggleList>
