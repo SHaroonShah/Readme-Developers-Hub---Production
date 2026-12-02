@@ -17,7 +17,7 @@ Use the Sandbox to test your Royal Mail integration before you start shipping in
 
 ## Tracked High Volume (THV) customers
 
-If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox Test Pack before moving to Production. Use your Royal Mail Sandbox Shipping Account and perform the following steps to complete your Sandbox Test Pack requirements.
+If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox Test Pack before moving to <Glossary>production</Glossary>. Use your Royal Mail Sandbox Shipping Account and perform the following steps to complete your Sandbox Test Pack requirements. <Glossary>test</Glossary>
 
 <Callout icon="🚧" theme="warn">
   ### _Important_
@@ -76,11 +76,11 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
   </ToggleListItem>
 </ToggleList>
 
-### Royal Mail Importers
+## Royal Mail Importers
 
-If you use the Royal Mail Import service, follow the separate [Sandbox Test Pack for Royal Mail import service](https://docs.intersoftsapient.net/v4.04/docs/royal-mail-importers-sandbox-test-pack).
+If you use the Royal Mail Import service, refer to the  [Sandbox Test Pack for Royal Mail import service](https://docs.intersoftsapient.net/v4.04/docs/royal-mail-importers-sandbox-test-pack) section for more details on the Test Pack requirements.
 
-### Optional: Request a review for other Royal Mail services
+## Request review for other Royal Mail services (optional)
 
 If you use a Royal Mail service other than THV or Royal Mail Import, you do not need to submit a Sandbox Test Pack. If you would like Intersoft to review your integration before you move to Production, email examples of your test labels and manifest to the Intersoft Onboarding team.
 
