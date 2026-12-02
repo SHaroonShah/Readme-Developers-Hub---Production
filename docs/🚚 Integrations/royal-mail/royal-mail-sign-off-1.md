@@ -11,9 +11,9 @@ metadata:
 ---
 Complete the Sandbox testing and Royal Mail sign-off required to use your Royal Mail services in Production with SAPIENT. Follow the requirements for your Royal Mail account type and the services you use.
 
-## Sandbox sign-off
+# Sandbox sign-off
 
-### Tracked High Volume (THV) customers
+## Tracked High Volume (THV) customers
 
 If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox Test Pack before moving to Production. Use your Sandbox Shipping Account for the steps below.
 
