@@ -11,6 +11,9 @@ metadata:
 ---
 Complete the <Glossary>Sandbox</Glossary> testing and Royal Mail sign-off required to use your Royal Mail services in <Glossary>Production</Glossary> with SAPIENT. Follow the requirements for your Royal Mail account type and the services you use.
 
+<Tabs>
+<Tab title="Sandbox sign-off">
+
 # Sandbox sign-off
 
 Use the Sandbox to test your Royal Mail integration before you start shipping in Production. If your service requires a Sandbox Test Pack, Intersoft reviews your test results before you move on to Royal Mail sign-off. Use this section to check for your service whether you need to submit a Test Pack or can request an optional review.
@@ -90,7 +93,8 @@ If you use the Royal Mail Import service, refer to the  [Sandbox Test Pack for R
 
 If you use a Royal Mail service other than THV or Royal Mail Import, you do not need to submit a Sandbox Test Pack. If you would like Intersoft to review your integration before you move to Production, email examples of your test labels and manifest to the Intersoft Onboarding team.
 
-***
+</Tab>
+<Tab title="Royal Mail sign-off">
 
 # Royal Mail sign-off
 
@@ -113,6 +117,9 @@ Some services require separate sign-off from Royal Mail. If you had to submit a 
 <Accordion title="Other Royal Mail customers">
   If you are unsure whether your service requires additional sign-off, please contact  your Royal Mail Account Manager to confirm the requirements.
 </Accordion>
+
+</Tab>
+</Tabs>
 
 ### Further assistance
 
