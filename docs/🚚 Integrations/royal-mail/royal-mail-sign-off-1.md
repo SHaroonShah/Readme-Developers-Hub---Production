@@ -17,7 +17,7 @@ Use the Sandbox to test your Royal Mail integration before you start shipping in
 
 ## Tracked High Volume (THV) customers
 
-If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox Test Pack before moving to Production. Use your Sandbox Shipping Account for the steps below.
+If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox Test Pack before moving to Production. Use your Royal Mail Sandbox Shipping Account and perform the following steps to complete your Sandbox Test Pack.
 
 <Callout icon="🚧" theme="warn">
   ### _Important_
