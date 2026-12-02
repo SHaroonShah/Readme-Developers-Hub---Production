@@ -72,7 +72,7 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
   <ToggleListItem title="5. Submit Test Pack"> 
 <br />
 
-    Once you have completed all the steps and requirements,  email your Test Pack to [onboarding@intersoft.co.uk](mailto:onboarding@intersoft.co.uk) for review.
+    Once you have completed all the steps and requirements, email your Test Pack to [onboarding@intersoft.co.uk](mailto:onboarding@intersoft.co.uk) for review.
   </ToggleListItem>
 </ToggleList>
 
