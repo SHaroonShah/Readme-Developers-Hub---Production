@@ -86,7 +86,7 @@ If you use a Royal Mail service other than THV or Royal Mail Import, you do not 
 
 ***
 
-## Royal Mail sign-off
+# Royal Mail sign-off
 
 Some services require separate sign-off from Royal Mail. If you had to submit a Sandbox Test Pack, wait for Intersoft to approve it before you proceed with the requirements for your service.
 
@@ -109,19 +109,19 @@ Some services require separate sign-off from Royal Mail. If you had to submit a 
 <br />
 
 <Accordion title="Other Royal Mail customers">
-  If you are unsure whether your service requires additional sign-off, ask your Royal Mail Account Manager to confirm the requirements.
+  If you are unsure whether your service requires additional sign-off, please contact  your Royal Mail Account Manager to confirm the requirements.
 </Accordion>
 
-## Get help
+### Further assistance
 
-For help with Sandbox testing or preparing your Test Pack, email the Intersoft Onboarding team at [onboarding@intersoft.co.uk](mailto:onboarding@intersoft.co.uk). For questions about Royal Mail’s sign-off requirements, contact your Royal Mail Account Manager.
+For help with Sandbox testing or preparing your Test Pack, email the Intersoft Onboarding team at [onboarding@intersoft.co.uk](mailto:onboarding@intersoft.co.uk). For any questions about Royal Mail’s sign-off requirements, contact your Royal Mail Account Manager.
 
 ***
 
-### See also
+#### See also
 
-<Cards>
-  <Card title="Royal Mail import service" href="https://docs.intersoftsapient.net/v4.04/docs/rm-importers" icon="far fa-truck">
+<Cards columns="2">
+  <Card title="Royal Mail import service" href="https://docs.intersoftsapient.net/v4.04/docs/rm-importers" icon="fad fa-file-import" target="_blank">
     Set up the Royal Mail Import service and create shipments for goods you import into the UK.
   </Card>
 </Cards>
