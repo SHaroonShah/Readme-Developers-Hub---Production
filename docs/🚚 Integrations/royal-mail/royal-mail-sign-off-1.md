@@ -15,10 +15,10 @@ Complete the <Glossary>Sandbox</Glossary> testing and Royal Mail sign-off requir
 
 Use the Sandbox to test your Royal Mail integration before you start shipping in Production. If your service requires a Sandbox Test Pack, Intersoft reviews your test results before you move on to Royal Mail sign-off. Use this section to check for your service whether you need to submit a Test Pack or can request an optional review.
 
-<Callout icon="🚧" theme="warn">
-  ### _Important: Sandbox Test Pack approval_
+<Callout icon="far fa-circle-info" theme="info">
+  ### _Note_
 
-  If Intersoft does not approve your Sandbox Test Pack, the Intersoft Onboarding team will share feedback and ask you to make the necessary changes. Intersoft will approve your Test Pack only after you address all the issues raised. Do not proceed to Royal Mail sign-off until Intersoft approves your Test Pack.
+  _If Intersoft does not approve your Sandbox Test Pack, the Intersoft Onboarding team will provide feedback and request the necessary changes. Your Test Pack will only be approved once all requirements have been met. Do not proceed with Royal Mail sign-off until Intersoft has approved your Test Pack._
 </Callout>
 
 ## Tracked High Volume (THV) customers
