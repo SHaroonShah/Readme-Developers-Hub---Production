@@ -94,16 +94,16 @@ Some services require separate sign-off from Royal Mail. If you had to submit a 
   <Callout icon="🚧" theme="warn">
     ### _Important_
 
-    Royal Mail must approve your physical labels. Intersoft’s approval of your Sandbox Test Pack does not replace Royal Mail’s physical label sign-off.
+    _Physical labels for Tracked High Volume (THV) services must be approved by Royal Mail. Intersoft’s approval of your Sandbox Test Pack does not replace Royal Mail’s physical label sign-off._
   </Callout>
 
-  After Intersoft approves your Sandbox Test Pack, contact your Royal Mail Account Manager to confirm the physical label sign-off process and what you need to provide.
+  After Intersoft approves your Sandbox Test Pack, contact your Royal Mail Account Manager to confirm the physical label sign-off process and requirements.
 </Accordion>
 
 <br />
 
 <Accordion title="Royal Mail Importers">
-  Once Intersoft approves your Sandbox Test Pack, follow the sign-off requirements for your Royal Mail Import service. See step five, **Complete label sign-off**, in [Set up your Production Shipping Account](https://docs.intersoftsapient.net/v4.04/docs/switching-the-account-to-production#how-to-set-up-your-production-shipping-account).
+  Once Intersoft approves your Sandbox Test Pack, follow the sign-off requirements for your Royal Mail Import service. For more information, refer to the step 5 **label sign-off**, in <Anchor target="_blank" href="https://docs.intersoftsapient.net/v4.04/docs/switching-the-account-to-production#how-to-set-up-your-production-shipping-account">Set up your Production Shipping Account</Anchor>.
 </Accordion>
 
 <br />
