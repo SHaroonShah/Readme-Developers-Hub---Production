@@ -39,7 +39,7 @@ If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox T
   <ToggleListItem title="2. Manifest test shipments"> 
 <br/>
 
-    Use the Manifest Shipments API to manifest your test shipments and include the Royal Mail Sales Order Summary in your Test Pack.
+    Use the Manifest Shipments API to <Glossary>manifest</Glossary> your test shipments and include the Royal Mail Sales Order Summary in your Test Pack.
 
     ***
   </ToggleListItem>
