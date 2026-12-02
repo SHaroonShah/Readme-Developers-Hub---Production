@@ -9,7 +9,7 @@ icon: fad fa-truck-fast
 metadata:
   robots: index
 ---
-Complete the <Glossary>Sandbox</Glossary> testing and Royal Mail sign-off required to use your Royal Mail services in <Glossary>production</Glossary> with SAPIENT. Follow the requirements for your Royal Mail account type and the services you use.
+Complete the <Glossary>Sandbox</Glossary> testing and Royal Mail sign-off required to use your Royal Mail services in <Glossary>Production</Glossary> with SAPIENT. Follow the requirements for your Royal Mail account type and the services you use.
 
 # Sandbox sign-off
 
