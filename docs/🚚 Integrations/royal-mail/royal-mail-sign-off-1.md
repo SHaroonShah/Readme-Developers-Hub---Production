@@ -4,7 +4,7 @@ excerpt: >-
   _Sign-off_ is a process used by the carrier that all necessary steps have been
   completed before using it for creating the shipments.
 deprecated: false
-hidden: false
+hidden: true
 icon: fad fa-truck-fast
 metadata:
   robots: index
