@@ -284,7 +284,7 @@ This integration represents a significant step towards optimising shipping funct
     </Cards>
   </Tab>
 
-  <Tab title="Sign-off" icon="fad fa-file-signature">
+  <Tab title="Sign-off" icon="far fa-file-signature">
 
   </Tab>
 </Tabs>
