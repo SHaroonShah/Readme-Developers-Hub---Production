@@ -284,8 +284,12 @@ This integration represents a significant step towards optimising shipping funct
     </Cards>
   </Tab>
 
-  <Tab title="Sign-off" icon="far fa-file-signature">
-
+  <Tab title="Sign-off">
+    <Cards columns="2">
+      <Card title="Royal Mail Sign-off Process" href="https://docs.intersoftsapient.net/docs/dx-freight-sign-off-copy" icon="fa-solid fa-file-signature" target="_blank">
+        Complete all the necessary steps before using Royal Mail for creating shipments on SAPIENT.
+      </Card>
+    </Cards>
   </Tab>
 </Tabs>
 
