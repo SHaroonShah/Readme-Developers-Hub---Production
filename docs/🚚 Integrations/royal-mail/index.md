@@ -283,6 +283,10 @@ This integration represents a significant step towards optimising shipping funct
       </Card>
     </Cards>
   </Tab>
+
+  <Tab title="Sign-off" icon="fad fa-file-signature">
+
+  </Tab>
 </Tabs>
 
 <Banner isInline={true} message="Ready to integrate?" color="#ffb600" textColor="#ffffff" fontSize="20px" fontWeight="bold" width="120px" />
