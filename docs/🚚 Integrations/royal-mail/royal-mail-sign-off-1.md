@@ -12,114 +12,110 @@ metadata:
 Complete the <Glossary>Sandbox</Glossary> testing and Royal Mail sign-off required to use your Royal Mail services in <Glossary>Production</Glossary> with SAPIENT. Follow the requirements for your Royal Mail account type and the services you use.
 
 <Tabs>
-<Tab title="Sandbox sign-off">
+  <Tab title="Sandbox sign-off">
+    # Sandbox sign-off
 
-# Sandbox sign-off
+    Use the Sandbox to test your Royal Mail integration before you start shipping in Production. If your service requires a Sandbox Test Pack, Intersoft reviews your test results before you move on to Royal Mail sign-off. Use this section to check for your service whether you need to submit a Test Pack or can request an optional review.
 
-Use the Sandbox to test your Royal Mail integration before you start shipping in Production. If your service requires a Sandbox Test Pack, Intersoft reviews your test results before you move on to Royal Mail sign-off. Use this section to check for your service whether you need to submit a Test Pack or can request an optional review.
+    ## Tracked High Volume (THV) customers
 
-<Callout icon="far fa-circle-info" theme="info">
-  ### _Note_
+    If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox Test Pack before moving to Production. Use your Royal Mail Sandbox <Glossary>shipping account</Glossary> and perform the following steps to complete your Sandbox Test Pack requirements.&#x20;
 
-  _If Intersoft does not approve your Sandbox Test Pack, the Intersoft Onboarding team will provide feedback and request the necessary changes. Your Test Pack will only be approved once all requirements have been met. Do not proceed with Royal Mail sign-off until Intersoft has approved your Test Pack._
-</Callout>
+    <Callout icon="🚧" theme="warn">
+      ### _Important_
 
-## Tracked High Volume (THV) customers
+      _Before you submit your Test Pack, make sure your integration complies with our&#x20;_[_API rate limits_](https://docs.intersoftsapient.net/docs/api-rate-limiting)_._
+    </Callout>
 
-If you use Royal Mail Tracked High Volume (THV) services, complete the Sandbox Test Pack before moving to Production. Use your Royal Mail Sandbox <Glossary>shipping account</Glossary> and perform the following steps to complete your Sandbox Test Pack requirements.&#x20;
+    <ToggleList>
+      <ToggleListItem title="1. Create test labels"> 
+    <br />
 
-<Callout icon="🚧" theme="warn">
-  ### _Important_
+        Create at least three test <Glossary>labels</Glossary> in SAPIENT using your Sandbox Shipping Account and the Royal Mail service you are testing. Use different destination details and a different weight for each label.
 
-  _Before you submit your Test Pack, make sure your integration complies with our&#x20;_[_API rate limits_](https://docs.intersoftsapient.net/docs/api-rate-limiting)_._
-</Callout>
+        ***
+      </ToggleListItem>
 
-<ToggleList>
-  <ToggleListItem title="1. Create test labels"> 
-<br />
+      <br />
 
-    Create at least three test <Glossary>labels</Glossary> in SAPIENT using your Sandbox Shipping Account and the Royal Mail service you are testing. Use different destination details and a different weight for each label.
+      <ToggleListItem title="2. Manifest test shipments"> 
+    <br/>
 
-    ***
-  </ToggleListItem>
+        Use the Manifest Shipments API to <Glossary>manifest</Glossary> your test shipments and include the Royal Mail Sales Order Summary in your Test Pack.
 
-  <br />
+        ***
+      </ToggleListItem>
 
-  <ToggleListItem title="2. Manifest test shipments"> 
-<br/>
+      <br />
 
-    Use the Manifest Shipments API to <Glossary>manifest</Glossary> your test shipments and include the Royal Mail Sales Order Summary in your Test Pack.
+      <ToggleListItem title="3. Gather API request and response examples"> 
+    <br />
 
-    ***
-  </ToggleListItem>
+        Include one example request and one example response for each of the following operations:
 
-  <br />
+        - Create Shipment
+        - Manifest Shipments
 
-  <ToggleListItem title="3. Gather API request and response examples"> 
-<br />
+        ***
+      </ToggleListItem>
 
-    Include one example request and one example response for each of the following operations:
+      <br />
 
-    - Create Shipment
-    - Manifest Shipments
+      <ToggleListItem title="4. Print test labels"> 
+    <br />
 
-    ***
-  </ToggleListItem>
+        Print your test labels using your production printer. Include an image or scan of the printed labels in your Test Pack for initial approval.
 
-  <br />
+        ***
+      </ToggleListItem>
 
-  <ToggleListItem title="4. Print test labels"> 
-<br />
+      <br />
 
-    Print your test labels using your production printer. Include an image or scan of the printed labels in your Test Pack for initial approval.
+      <ToggleListItem title="5. Submit Test Pack"> 
+    <br />
 
-    ***
-  </ToggleListItem>
+        Once you have completed all the steps and requirements, email your Test Pack to [onboarding@intersoft.co.uk](mailto:onboarding@intersoft.co.uk) for review.
+      </ToggleListItem>
+    </ToggleList>
 
-  <br />
+    ## Royal Mail Importers
 
-  <ToggleListItem title="5. Submit Test Pack"> 
-<br />
+    If you use the Royal Mail Import service, refer to the  [Sandbox Test Pack for Royal Mail import service](https://docs.intersoftsapient.net/v4.04/docs/royal-mail-importers-sandbox-test-pack) section for more details on the Test Pack requirements.
 
-    Once you have completed all the steps and requirements, email your Test Pack to [onboarding@intersoft.co.uk](mailto:onboarding@intersoft.co.uk) for review.
-  </ToggleListItem>
-</ToggleList>
+    ## Request review for other Royal Mail services (optional)
 
-## Royal Mail Importers
+    If you use a Royal Mail service other than THV or Royal Mail Import, you do not need to submit a Sandbox Test Pack. If you would like Intersoft to review your integration before you move to Production, email examples of your test labels and manifest to the Intersoft Onboarding team.
+  </Tab>
 
-If you use the Royal Mail Import service, refer to the  [Sandbox Test Pack for Royal Mail import service](https://docs.intersoftsapient.net/v4.04/docs/royal-mail-importers-sandbox-test-pack) section for more details on the Test Pack requirements.
+  <Tab title="Royal Mail sign-off">
+    # Royal Mail sign-off
 
-## Request review for other Royal Mail services (optional)
+    Some services require separate sign-off from Royal Mail. If you had to submit a Sandbox Test Pack, wait for Intersoft to approve it before you proceed with the requirements for your service.
 
-If you use a Royal Mail service other than THV or Royal Mail Import, you do not need to submit a Sandbox Test Pack. If you would like Intersoft to review your integration before you move to Production, email examples of your test labels and manifest to the Intersoft Onboarding team.
+    <Callout icon="far fa-circle-info" theme="info">
+      ### _Note_
 
-</Tab>
-<Tab title="Royal Mail sign-off">
+      _If Intersoft does not approve your Sandbox Test Pack, the Intersoft Onboarding team will provide feedback and request the necessary changes. Your Test Pack will only be approved once all requirements have been met. Do not proceed with Royal Mail sign-off until Intersoft has approved your Test Pack._
+    </Callout>
 
-# Royal Mail sign-off
+    <Accordion title="Tracked High Volume (THV) customers">
+      <Callout icon="🚧" theme="warn">
+        ### _Important_
 
-Some services require separate sign-off from Royal Mail. If you had to submit a Sandbox Test Pack, wait for Intersoft to approve it before you proceed with the requirements for your service.
+        _Physical labels for Tracked High Volume (THV) services must be approved by Royal Mail. Intersoft’s approval of your Sandbox Test Pack does not replace Royal Mail’s physical label sign-off._
+      </Callout>
 
-<Accordion title="Tracked High Volume (THV) customers">
-  <Callout icon="🚧" theme="warn">
-    ### _Important_
+      After Intersoft approves your Sandbox Test Pack, contact your Royal Mail Account Manager to confirm the physical label sign-off process and requirements.
+    </Accordion>
 
-    _Physical labels for Tracked High Volume (THV) services must be approved by Royal Mail. Intersoft’s approval of your Sandbox Test Pack does not replace Royal Mail’s physical label sign-off._
-  </Callout>
+    <Accordion title="Royal Mail Importers">
+      Once Intersoft approves your Sandbox Test Pack, follow the sign-off requirements for your Royal Mail Import service. For more information, refer to step 5—**label sign-off**, in the <Anchor target="_blank" href="https://docs.intersoftsapient.net/v4.04/docs/switching-the-account-to-production#how-to-set-up-your-production-shipping-account">Set up your Production Shipping Account</Anchor> section.
+    </Accordion>
 
-  After Intersoft approves your Sandbox Test Pack, contact your Royal Mail Account Manager to confirm the physical label sign-off process and requirements.
-</Accordion>
-<br />
-
-<Accordion title="Royal Mail Importers">
-  Once Intersoft approves your Sandbox Test Pack, follow the sign-off requirements for your Royal Mail Import service. For more information, refer to step 5—**label sign-off**, in the <Anchor target="_blank" href="https://docs.intersoftsapient.net/v4.04/docs/switching-the-account-to-production#how-to-set-up-your-production-shipping-account">Set up your Production Shipping Account</Anchor> section.
-</Accordion>
-
-<Accordion title="Other Royal Mail customers">
-  If you are unsure whether your service requires additional sign-off, please contact  your Royal Mail Account Manager to confirm the requirements.
-</Accordion>
-
-</Tab>
+    <Accordion title="Other Royal Mail customers">
+      If you are unsure whether your service requires additional sign-off, please contact  your Royal Mail Account Manager to confirm the requirements.
+    </Accordion>
+  </Tab>
 </Tabs>
 
 ### Further assistance
