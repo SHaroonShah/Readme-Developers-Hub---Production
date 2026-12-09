@@ -154,7 +154,7 @@
                         "PostingLocationCode": "2345654321",
                         "ObaAccessCode": "123456",
                         "ReceivingHubCode": "002610",
-                        "ShippingLocationId": "b81b5dac-ea16-444a-ae1d-c770bd9ac389"
+                        "ShippingLocationId": "ce4bf6ce-2a8b-4a7c-8ce6-f59496e1bcc9"
                       }
                     ]
                   }
@@ -730,12 +730,12 @@
                       "ContentType": "NDX",
                       "ServiceCode": "CRL1",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "e4955fe6-e3fd-428f-a1c7-c9c528460314",
+                      "ShippingAccountId": "dddf0fb3-3d79-4d1d-a7cc-d1e95ddac489",
                       "Reference1": "OrderRef56"
                     },
                     "Destination": {
@@ -775,15 +775,15 @@
                       "ContentType": "NDX",
                       "ServiceCode": "CRL1",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM",
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "302c886c-52ad-4597-ae5b-ca5c5834927f",
-                      "ShippingLocationId": "56e486db-271f-4a68-aa5a-51eee9048608",
+                      "ShippingAccountId": "a1d217bb-0c4f-4a1c-b63b-29415f964fb1",
+                      "ShippingLocationId": "24806da6-895a-4513-83e0-d71c15b9e144",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -873,13 +873,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "OLA",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "MM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "14419a8a-9c2d-45ae-a857-8d7b17e953cf",
+                      "ShippingAccountId": "f43848cc-a0bc-4d04-84e9-1c2838a387da",
                       "Reference1": "OrderRef56"
                     },
                     "Destination": {
@@ -983,15 +983,15 @@
                       "ContentType": "NDX",
                       "ServiceCode": "OLA",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "MM",
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "bfb90234-b287-4913-855e-aa119df9c84e",
-                      "ShippingLocationId": "1cce22a2-a6f7-4ce2-978a-640297c54603",
+                      "ShippingAccountId": "1b2a6123-c9a2-46dc-a5dc-ac4734783d0a",
+                      "ShippingLocationId": "1205e515-6d3b-4854-ab92-561569dd225c",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -1050,7 +1050,9 @@
                         "CountryOfOrigin": "CN",
                         "ManufactureProductId": "5449000000996",
                         "StandardisedProductId": "4006381333931",
-                        "PGAReferenceNumber": "FDA-PN-0001234567"
+                        "PGAReferenceNumber": "FDA-PN-0001234567",
+                        "EUDRReferenceType": "C716",
+                        "EUDRReferenceValue": "99EU9999999999"
                       },
                       {
                         "SkuCode": "SKU456",
@@ -1064,7 +1066,9 @@
                         "CountryOfOrigin": "CN",
                         "ManufactureProductId": "5449000000997",
                         "StandardisedProductId": "4006381333932",
-                        "PGAReferenceNumber": "FDA-PN-0001234567"
+                        "PGAReferenceNumber": "FDA-PN-0001234567",
+                        "EUDRReferenceType": "C716",
+                        "EUDRReferenceValue": "99EU9999999999"
                       }
                     ],
                     "Customs": {
@@ -1076,7 +1080,7 @@
                       "OtherCharges": 32,
                       "QuotedLandedCost": 82.74,
                       "InvoiceNumber": "INV-12345",
-                      "InvoiceDate": "2026-11-03",
+                      "InvoiceDate": "2026-12-09",
                       "ExportLicenceRequired": false,
                       "Airn": "231.002.999-00"
                     },
@@ -1218,13 +1222,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "TPS",
                       "DescriptionOfGoods": "Aftershave",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "07e53abc-f404-4e75-8395-b621533caac9",
+                      "ShippingAccountId": "31e82ba9-6d39-4cda-8a6f-19a26f07bbf3",
                       "Reference1": "OrderRef56"
                     },
                     "Destination": {
@@ -1323,14 +1327,14 @@
                       "ContentType": "NDX",
                       "ServiceCode": "OLA",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "MM",
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "53cfa8ed-5133-4e8c-8e7d-fc713a8478b5",
+                      "ShippingAccountId": "55f6e1b2-b2b8-4f28-b51b-3f434f24e090",
                       "Reference1": "OrderRef56"
                     },
                     "Destination": {
@@ -1406,7 +1410,7 @@
                     "value": {
                       "Packages": [
                         {
-                          "ShipmentId": "e1605b49-5422-4fe4-b480-e83bdcd6a40f",
+                          "ShipmentId": "c6e4faa1-1aa9-4466-ac65-616fcf7d2dd6",
                           "PackageOccurrence": 1
                         }
                       ]
@@ -1419,7 +1423,7 @@
                           "CarrierDetails": {
                             "UniqueId": "3A07033860010000B2268"
                           },
-                          "ShipmentId": "0905a28f-f7e2-47bc-9bc3-b62038d41a2d",
+                          "ShipmentId": "45bbf586-8491-4835-9104-25fc83acceed",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "TT123456785GB",
                           "CarrierTrackingUrl": "https://www.royalmail.com/track-your-item#/tracking-results/TT123456785GB"
@@ -1436,7 +1440,7 @@
                           "CarrierDetails": {
                             "UniqueId": "4F006978600000137EB39"
                           },
-                          "ShipmentId": "0dbd4493-0b43-400d-8bf2-5d39d9dcdd06",
+                          "ShipmentId": "7bade7bb-39aa-4ea3-af49-9757185b7f5c",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "TT000250025GB",
                           "CarrierTrackingUrl": "https://www.royalmail.com/track-your-item#/tracking-results/TT000250025GB"
@@ -1465,7 +1469,7 @@
                               "Primary1DBarcodeData": "TT123456785GB"
                             }
                           },
-                          "ShipmentId": "c8164a36-9974-4abd-aae3-69f8e66975be",
+                          "ShipmentId": "7d74f842-c50a-4bb9-988f-3a423df1b7ba",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "TT123456785GB",
                           "CarrierTrackingUrl": "https://www.royalmail.com/track-your-item#/tracking-results/TT123456785GB"
@@ -1502,7 +1506,7 @@
                           "CarrierDetails": {
                             "UniqueId": "4F2310202400000AF1E3E"
                           },
-                          "ShipmentId": "ceb31f5f-62a7-46c9-aa20-d7fca7de82bd",
+                          "ShipmentId": "59f8e5c0-db5e-4ca5-b5ed-338e0c2dadb6",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "TT000250025GB",
                           "CarrierTrackingUrl": "https://www.royalmail.com/track-your-item#/tracking-results/TT000250025GB"
@@ -1511,7 +1515,7 @@
                           "CarrierDetails": {
                             "UniqueId": "4F2310202400000AF1E4C"
                           },
-                          "ShipmentId": "3fc44e8d-7cdd-4e28-87ee-ba0e52cf3bc7",
+                          "ShipmentId": "c6afc7fa-530f-4667-9553-8614c81971f8",
                           "PackageOccurrence": 2,
                           "TrackingNumber": "TT000250026GB",
                           "CarrierTrackingUrl": "https://www.royalmail.com/track-your-item#/tracking-results/TT000250026GB"
@@ -1534,7 +1538,7 @@
                               "PartnerTrackingUrl": "https://gls-group.com/GROUP/en/parcel-tracking"
                             }
                           },
-                          "ShipmentId": "b525d1d9-14b0-4a46-855e-e0c24a37a2d2",
+                          "ShipmentId": "3281fa1b-7809-441f-a651-2c0a1e70f052",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "TT000250025GB",
                           "CarrierTrackingUrl": "https://www.royalmail.com/track-your-item#/tracking-results/TT000250025GB"
@@ -1556,7 +1560,7 @@
                               "PartnerTrackingUrl": "https://gls-group.com/GROUP/en/parcel-tracking"
                             }
                           },
-                          "ShipmentId": "bb862528-e507-4b25-9a72-b02b52e08eea",
+                          "ShipmentId": "7725088d-07ad-43d3-976a-75f89a4f19bb",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "TT000250025GB",
                           "CarrierTrackingUrl": "https://www.royalmail.com/track-your-item#/tracking-results/TT000250025GB",
@@ -1572,7 +1576,7 @@
                               "PartnerTrackingUrl": "https://gls-group.com/GROUP/en/parcel-tracking"
                             }
                           },
-                          "ShipmentId": "2639c7d1-4054-4e96-8c66-52017d030d27",
+                          "ShipmentId": "103c3cbb-5ab6-4e20-9aa3-3b9f98ee18c4",
                           "PackageOccurrence": 2,
                           "TrackingNumber": "TT000250026GB",
                           "CarrierTrackingUrl": "https://www.royalmail.com/track-your-item#/tracking-results/TT000250026GB",
@@ -1654,12 +1658,12 @@
                       "ContentType": "NDX",
                       "ServiceCode": "CRL1",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "1051b350-de92-4502-b885-7f7e152e7348",
+                      "ShippingAccountId": "d1a38dc8-d995-43aa-b9e4-c2287b31fb5d",
                       "Reference1": "OrderRef56"
                     },
                     "Destination": {
@@ -1699,15 +1703,15 @@
                       "ContentType": "NDX",
                       "ServiceCode": "CRL1",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM",
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "9cb78b6e-3ae0-4cea-87da-e068b695a169",
-                      "ShippingLocationId": "2a5fdadb-10a9-46d6-998b-12eee9344da1",
+                      "ShippingAccountId": "5701a40d-7720-4fc2-aa1f-47b797a7a31f",
+                      "ShippingLocationId": "127b81b3-d54c-4417-b798-8cb77071bc9b",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -1797,13 +1801,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "OLA",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "MM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "7fb04867-53af-4fde-a45f-17da58a4b6c0",
+                      "ShippingAccountId": "f6862f69-3a0b-4f8d-9b5d-84be4322c75e",
                       "Reference1": "OrderRef56"
                     },
                     "Destination": {
@@ -1907,15 +1911,15 @@
                       "ContentType": "NDX",
                       "ServiceCode": "OLA",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "MM",
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "b49c4d0a-d872-4cae-a792-dd5154b85ac8",
-                      "ShippingLocationId": "dba81707-fdf6-412d-b0ac-9b56ab99356c",
+                      "ShippingAccountId": "47098724-ac81-450a-aa99-c06980b329b1",
+                      "ShippingLocationId": "b43cfcc0-2b96-4e91-a2ea-788b6a57b116",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -1974,7 +1978,9 @@
                         "CountryOfOrigin": "CN",
                         "ManufactureProductId": "5449000000996",
                         "StandardisedProductId": "4006381333931",
-                        "PGAReferenceNumber": "FDA-PN-0001234567"
+                        "PGAReferenceNumber": "FDA-PN-0001234567",
+                        "EUDRReferenceType": "C716",
+                        "EUDRReferenceValue": "99EU9999999999"
                       },
                       {
                         "SkuCode": "SKU456",
@@ -1988,7 +1994,9 @@
                         "CountryOfOrigin": "CN",
                         "ManufactureProductId": "5449000000997",
                         "StandardisedProductId": "4006381333932",
-                        "PGAReferenceNumber": "FDA-PN-0001234567"
+                        "PGAReferenceNumber": "FDA-PN-0001234567",
+                        "EUDRReferenceType": "C716",
+                        "EUDRReferenceValue": "99EU9999999999"
                       }
                     ],
                     "Customs": {
@@ -2000,7 +2008,7 @@
                       "OtherCharges": 32,
                       "QuotedLandedCost": 82.74,
                       "InvoiceNumber": "INV-12345",
-                      "InvoiceDate": "2026-11-03",
+                      "InvoiceDate": "2026-12-09",
                       "ExportLicenceRequired": false,
                       "Airn": "231.002.999-00"
                     },
@@ -2142,13 +2150,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "TPS",
                       "DescriptionOfGoods": "Aftershave",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "7da325ea-6039-46f4-b1b2-20c55ddfd927",
+                      "ShippingAccountId": "65f775c0-dfa1-4ebd-99c7-49c998684a66",
                       "Reference1": "OrderRef56"
                     },
                     "Destination": {
@@ -2247,14 +2255,14 @@
                       "ContentType": "NDX",
                       "ServiceCode": "OLA",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "MM",
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "6d38f210-e26a-4d41-a396-f11f88eb470e",
+                      "ShippingAccountId": "b1c707f9-c587-4ef6-9377-43c8e2ed6c7b",
                       "Reference1": "OrderRef56"
                     },
                     "Destination": {
@@ -2326,7 +2334,7 @@
                   "$ref": "#/components/schemas/CreateShipmentViaWebhookResponse"
                 },
                 "example": {
-                  "RequestId": "37443022-8cf6-40d6-a829-245c40237437"
+                  "RequestId": "560785a5-9e4b-4020-af25-690455c86bce"
                 }
               }
             }
@@ -2592,8 +2600,8 @@
               "examples": {
                 "Create Collection With Timeslot ID": {
                   "value": {
-                    "SlotReservationId": "8954637a-deb7-4991-9aac-c80f1fe3f42e",
-                    "SlotDate": "2026-11-03",
+                    "SlotReservationId": "0cb62c7e-0588-4900-b11e-752926401720",
+                    "SlotDate": "2026-12-09",
                     "BringMyLabel": false,
                     "OptOutFromRmNotifications": false,
                     "CollectionSafePlace": "Safe place description"
@@ -2608,8 +2616,8 @@
                 },
                 "Create Collection With Opt Out From RM Notifications": {
                   "value": {
-                    "SlotReservationId": "48499b1f-95b9-4893-9d84-faa9dff22d3e",
-                    "SlotDate": "2026-11-03",
+                    "SlotReservationId": "be6b4e04-fbc7-488b-a72d-8c8bbf8a718b",
+                    "SlotDate": "2026-12-09",
                     "BringMyLabel": false,
                     "OptOutFromRmNotifications": true,
                     "CollectionSafePlace": "Safe place description"
@@ -2617,16 +2625,16 @@
                 },
                 "Create Collection Without Collection Safe Place": {
                   "value": {
-                    "SlotReservationId": "2ca2581c-2b67-45de-8aef-4e81b05e217e",
-                    "SlotDate": "2026-11-03",
+                    "SlotReservationId": "f4ba6b39-9cc8-4e1d-856c-0e05d73494d8",
+                    "SlotDate": "2026-12-09",
                     "BringMyLabel": false,
                     "OptOutFromRmNotifications": false
                   }
                 },
                 "Create Collection With Collection Safe Place": {
                   "value": {
-                    "SlotReservationId": "bafb57c3-c7c1-4c11-adee-c5c98d817913",
-                    "SlotDate": "2026-11-03",
+                    "SlotReservationId": "f29cd294-7369-4e50-8ddb-66b052720fcc",
+                    "SlotDate": "2026-12-09",
                     "BringMyLabel": false,
                     "OptOutFromRmNotifications": false,
                     "CollectionSafePlace": "Safe place description"
@@ -2731,15 +2739,15 @@
                 },
                 "example": {
                   "ShipmentId": "072d80e4-8f9f-42e4-9c03-6b81a3597ce6",
-                  "SlotReservationId": "05dce9ce-1b46-48e7-b35a-86b51391bf7d",
-                  "SlotReservationExpiryTime": "2026-11-03T09:00:21.375Z",
+                  "SlotReservationId": "c308809e-50f9-4120-9ce7-3b75ea1fc637",
+                  "SlotReservationExpiryTime": "2026-12-09T09:28:50.193Z",
                   "Slots": [
                     {
-                      "SlotDate": "2026-11-04",
+                      "SlotDate": "2026-12-10",
                       "EstimatedWindow": "14:30-16:30"
                     },
                     {
-                      "SlotDate": "2026-11-05",
+                      "SlotDate": "2026-12-11",
                       "EstimatedWindow": "14:30-16:30"
                     }
                   ]
@@ -3054,12 +3062,12 @@
                     {
                       "ContainerId": "South East",
                       "ContainerBarcode": "TT12345678GB",
-                      "CreatedDateUtc": "2026-11-03T08:45:21.617Z",
+                      "CreatedDateUtc": "2026-12-09T09:13:50.380Z",
                       "ShippingLocationAlias": "Northern Warehouse",
                       "ShippingLocationId": "93f6d928-9456-434a-9d69-60f3b7dea091",
                       "ContainerStatus": "Manifested",
                       "DestinationCountryCode": "GB",
-                      "ExportDate": "2026-11-03",
+                      "ExportDate": "2026-12-09",
                       "Mawb": "125-12345678",
                       "RmService": "P",
                       "RmProduct": "T",
@@ -3074,12 +3082,12 @@
                     {
                       "ContainerId": "South West",
                       "ContainerBarcode": "TT12345679GB",
-                      "CreatedDateUtc": "2026-11-02T08:45:21.617Z",
+                      "CreatedDateUtc": "2026-12-08T09:13:50.380Z",
                       "ShippingLocationAlias": "Northern Warehouse",
                       "ShippingLocationId": "93f6d928-9456-434a-9d69-60f3b7dea091",
                       "ContainerStatus": "Active",
                       "DestinationCountryCode": "GB",
-                      "ExportDate": "2026-11-03",
+                      "ExportDate": "2026-12-09",
                       "Mawb": "125-12345678",
                       "RmService": "S",
                       "RmProduct": "O",
@@ -3625,12 +3633,12 @@
                     "value": {
                       "ContainerId": "South East",
                       "ContainerBarcode": "TT12345678GB",
-                      "CreatedDateUtc": "2026-11-03T08:45:21.963Z",
+                      "CreatedDateUtc": "2026-12-09T09:13:50.517Z",
                       "ShippingLocationAlias": "Northern Warehouse",
                       "ShippingLocationId": "93f6d928-9456-434a-9d69-60f3b7dea091",
                       "ContainerStatus": "Active",
                       "DestinationCountryCode": "GB",
-                      "ExportDate": "2026-11-03",
+                      "ExportDate": "2026-12-09",
                       "Mawb": "125-12345678",
                       "RmService": "P",
                       "RmProduct": "T",
@@ -3647,12 +3655,12 @@
                     "value": {
                       "ContainerId": "South East",
                       "ContainerBarcode": "TT12345678GB",
-                      "CreatedDateUtc": "2026-11-03T08:45:21.964Z",
+                      "CreatedDateUtc": "2026-12-09T09:13:50.519Z",
                       "ShippingLocationAlias": "Northern Warehouse",
                       "ShippingLocationId": "93f6d928-9456-434a-9d69-60f3b7dea091",
                       "ContainerStatus": "Active",
                       "DestinationCountryCode": "GB",
-                      "ExportDate": "2026-11-03",
+                      "ExportDate": "2026-12-09",
                       "Mawb": "125-12345678",
                       "RmService": "P",
                       "RmProduct": "T",
@@ -5535,6 +5543,21 @@
             "type": "string",
             "description": "The Partner Government Agency (PGA) reference number associated with the item, used to support customs and regulatory requirements for shipments to the United States and US territories.\r<br />\r<br />***Note:** This field is applicable to shipments destined for the United States and US territories.*",
             "nullable": true
+          },
+          "EUDRReferenceType": {
+            "maxLength": 4,
+            "pattern": "^[a-zA-Z0-9]*$",
+            "type": "string",
+            "description": "Specifies the type of EUDR reference applicable to the shipment item.<br/><br/>Accepted values are the following:<br/><br/>• C716<br/>• C717<br/>• Y129<br/>• Y132<br/>• Y133<br/>• Y141<br/>• Y187<br/>• Y190<br/>• Y191",
+            "nullable": true
+          },
+          "EUDRReferenceValue": {
+            "maxLength": 50,
+            "pattern": "^[a-zA-Z0-9]*$",
+            "type": "string",
+            "description": "Specifies the EUDR reference value applicable to the shipment item and associated with the selected **EUDRReferenceType**.<br/><br/>***Note**: When **EUDRReferenceType** is set to **C716** or **C717**, this field is required.*<br/><br/><i>• For **C716**, provide a valid Due Diligence Statement (DDS) reference.<br/>• For **C717**, provide a valid Simplified Declaration Identifier (SDI).</i>",
+            "nullable": true,
+            "example": "99EU9999999999"
           },
           "Hazmat": {
             "$ref": "#/components/schemas/Hazmat"

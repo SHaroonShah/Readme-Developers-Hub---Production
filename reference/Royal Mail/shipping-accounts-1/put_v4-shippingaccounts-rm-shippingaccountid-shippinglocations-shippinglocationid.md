@@ -1,8 +1,7 @@
 ---
 api:
   file: sapient-royal-mail-api.json
-  operationId: >-
-    put_v4-shippingaccounts-rm-shippingaccountid-shippinglocations-shippinglocationid
+  operationId: put_v4-shippingaccounts-rm-shippingaccountid-shippinglocations-shippinglocationid
 hidden: false
 metadata:
   title: ''
