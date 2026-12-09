@@ -86,7 +86,7 @@
                     "value": {
                       "ShippingAccounts": [
                         {
-                          "ShippingAccountId": "6df2123a-0e8a-40e8-8bd4-fc8219e9b811",
+                          "ShippingAccountId": "2524a10e-b84d-4b1c-8c5c-757cfd3ba9a2",
                           "CarrierCode": "INPOSTGLB",
                           "AccountNumber": "IN0000001",
                           "AccountType": "Sandbox",
@@ -96,12 +96,12 @@
                           "ContactName": "John Smith",
                           "ContactNumber": "0123456789",
                           "LastUpdatedBy": "User A",
-                          "LastUpdatedDateUtc": "2026-11-03T08:51:39.710Z",
+                          "LastUpdatedDateUtc": "2026-12-09T09:24:22.923Z",
                           "ClientId": "inpost-client-id",
                           "OrganisationId": "inpost-organisation-id"
                         },
                         {
-                          "ShippingAccountId": "adcac380-1a58-470f-a9e7-534652ea4edc",
+                          "ShippingAccountId": "fd726e4f-e4a5-4b43-b94c-111a10f3af53",
                           "CarrierCode": "INPOSTGLB",
                           "AccountNumber": "IN0000002",
                           "AccountType": "Sandbox",
@@ -111,7 +111,7 @@
                           "ContactName": "Joan Smith",
                           "ContactNumber": "0123456789",
                           "LastUpdatedBy": "User B",
-                          "LastUpdatedDateUtc": "2026-11-03T08:51:39.710Z",
+                          "LastUpdatedDateUtc": "2026-12-09T09:24:22.923Z",
                           "ClientId": "inpost-client-id-2",
                           "OrganisationId": "inpost-organisation-id-2"
                         }
@@ -262,7 +262,7 @@
                 "examples": {
                   "Response": {
                     "value": {
-                      "ShippingAccountId": "592ec113-e518-4c13-b6ea-0962fad25bb2",
+                      "ShippingAccountId": "7e6309b5-87e7-4512-87ef-4458dd1596e0",
                       "CarrierCode": "INPOSTGLB",
                       "AccountNumber": "IN0000001",
                       "AccountType": "Sandbox",
@@ -272,7 +272,7 @@
                       "ContactName": "John Smith",
                       "ContactNumber": "0123456789",
                       "LastUpdatedBy": "User A",
-                      "LastUpdatedDateUtc": "2026-11-03T08:51:39.834Z",
+                      "LastUpdatedDateUtc": "2026-12-09T09:24:23.050Z",
                       "ClientId": "inpost-client-id",
                       "OrganisationId": "inpost-organisation-id"
                     }
@@ -658,13 +658,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "2V",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "603a5cb7-575c-4597-976d-ddc71e1b1f8b",
+                      "ShippingAccountId": "d7153002-4d08-4e3d-950d-7a90598888e7",
                       "Reference1": "OrderRef56",
                       "Address": {
                         "ContactEmail": "shippermail@example.com",
@@ -714,15 +714,15 @@
                       "ContentType": "NDX",
                       "ServiceCode": "2V",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "d70dc878-0e3d-4ccb-828b-4a0862cf37a7",
-                      "ShippingLocationId": "3f0d8182-783e-4ce5-b8b3-607d7dc2945e",
+                      "ShippingAccountId": "c200f2f8-73d3-4caa-99c2-6b0676229c20",
+                      "ShippingLocationId": "00a14061-c5fd-4e04-9dfb-7e178086fa81",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -813,13 +813,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "2L",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "9ad4be13-817b-4a96-b8b3-db1068416857",
+                      "ShippingAccountId": "b6e36234-e311-4fa7-a5d9-29dc046b3237",
                       "Reference1": "OrderRef56",
                       "Address": {
                         "ContactEmail": "shippermail@example.com",
@@ -868,15 +868,15 @@
                       "ContentType": "NDX",
                       "ServiceCode": "2L",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "5d5f0e78-3ee3-4c06-aca0-a0143fdf54f3",
-                      "ShippingLocationId": "4b6a2d3e-6b37-4f73-9897-08d4da79bb72",
+                      "ShippingAccountId": "836d6e12-1502-4539-9def-763be2bda691",
+                      "ShippingLocationId": "8806abf7-8522-4055-ae8c-e47992182255",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -975,13 +975,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "RT",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "353cd320-3266-4ec0-af7f-e4e0d44719dc",
+                      "ShippingAccountId": "e4274335-83b3-4895-980f-f792f323cc34",
                       "Reference1": "OrderRef56",
                       "Address": {
                         "ContactEmail": "shippermail@example.com",
@@ -1033,7 +1033,7 @@
                     "value": {
                       "Packages": [
                         {
-                          "ShipmentId": "41150b06-5a84-46ad-a836-7b25197f5328",
+                          "ShipmentId": "5fde872b-097d-489c-b736-f8bae41bb494",
                           "PackageOccurrence": 1
                         }
                       ]
@@ -1043,7 +1043,7 @@
                     "value": {
                       "Packages": [
                         {
-                          "ShipmentId": "66df9998-e846-4e40-81c3-b1a67583a5a2",
+                          "ShipmentId": "db57bbbf-7780-4921-af58-ac07c0d23820",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "IPG000000001234567",
                           "CarrierTrackingUrl": "https://inpost.co.uk/tracking/result?parcel_code=IPG000000001234567"
@@ -1057,7 +1057,7 @@
                       "LabelFormat": "PDF",
                       "Packages": [
                         {
-                          "ShipmentId": "91c29598-cda6-40de-8ae9-7c308c586b99",
+                          "ShipmentId": "4e2e1364-6338-4a82-b64d-e8166a1bed25",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "IPG000000001234567",
                           "CarrierTrackingUrl": "https://inpost.co.uk/tracking/result?parcel_code=IPG000000001234567"
@@ -1071,7 +1071,7 @@
                       "LabelFormat": "PNG",
                       "Packages": [
                         {
-                          "ShipmentId": "33cdbd46-c59c-4788-8bd7-b83284814ae6",
+                          "ShipmentId": "9fe01ed9-ddd6-455d-b515-facaf7ff0dd9",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "IPG000000001234567",
                           "CarrierTrackingUrl": "https://inpost.co.uk/tracking/result?parcel_code=IPG000000001234567"
@@ -1085,7 +1085,7 @@
                       "LabelFormat": "ZPL203DPI",
                       "Packages": [
                         {
-                          "ShipmentId": "8b33da17-9e11-4628-9272-1fb1babd860c",
+                          "ShipmentId": "28a77e94-d689-4618-8bba-43dd693b8799",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "IPG000000001234567",
                           "CarrierTrackingUrl": "https://inpost.co.uk/tracking/result?parcel_code=IPG000000001234567"
@@ -1169,13 +1169,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "2V",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "d9acf025-75bb-48da-b5ad-2a146838b6ca",
+                      "ShippingAccountId": "bce0453a-b93d-49f5-bf89-02b7a99c23cc",
                       "Reference1": "OrderRef56",
                       "Address": {
                         "ContactEmail": "shippermail@example.com",
@@ -1225,15 +1225,15 @@
                       "ContentType": "NDX",
                       "ServiceCode": "2V",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "d4d3bd22-675a-4105-a277-3c8d56c808b5",
-                      "ShippingLocationId": "04eb557b-64fa-4117-b965-4cd2a33a9b52",
+                      "ShippingAccountId": "d60f05fe-5217-40c4-b092-87bb8afda4af",
+                      "ShippingLocationId": "0d004c0b-ebdd-4dfa-a39f-585c4299659c",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -1324,13 +1324,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "2L",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "b5016ce2-c3fc-4d58-8b3b-0be50be6e31a",
+                      "ShippingAccountId": "635d8622-14bc-4616-b534-173104051534",
                       "Reference1": "OrderRef56",
                       "Address": {
                         "ContactEmail": "shippermail@example.com",
@@ -1379,15 +1379,15 @@
                       "ContentType": "NDX",
                       "ServiceCode": "2L",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "88a11ac1-270a-4b3e-973d-f20b69dc17ea",
-                      "ShippingLocationId": "9ea0ae16-f837-422b-b045-620b42373c09",
+                      "ShippingAccountId": "69668a54-78dd-48a9-a9c0-11206316f3c0",
+                      "ShippingLocationId": "18517ff4-29e4-4902-a2da-b808292bdeed",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -1486,13 +1486,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "RT",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "b112fabf-f405-481b-918d-adc40916e438",
+                      "ShippingAccountId": "9cd77dac-51ef-4d77-806f-a005fab4fb81",
                       "Reference1": "OrderRef56",
                       "Address": {
                         "ContactEmail": "shippermail@example.com",
@@ -1540,7 +1540,7 @@
                   "$ref": "#/components/schemas/CreateShipmentViaWebhookResponse"
                 },
                 "example": {
-                  "RequestId": "4b63bed9-48c4-4fff-b10f-d221ab7d7c57"
+                  "RequestId": "88cc70eb-9029-491e-afee-9c198c260ad5"
                 }
               }
             }
@@ -1629,7 +1629,7 @@
                 "examples": {
                   "PDF": {
                     "value": {
-                      "ShipmentId": "a75f851c-0f94-4ad9-b7b9-0ef017a09819",
+                      "ShipmentId": "92ff09af-a9ad-4540-95a2-d06d03b8c6d5",
                       "TrackingNumber": "IPG000000001234567",
                       "CarrierTrackingUrl": "https://inpost.co.uk/tracking/result?parcel_code=IPG000000001234567",
                       "Label": "jVBERw0KGgoAAAANSUhEUgAA.....A4QAAAXcCAYAAAB6Q0CbAAAAAXNSR0IArs4",
@@ -2892,6 +2892,21 @@
             "type": "string",
             "description": "The Partner Government Agency (PGA) reference number associated with the item, used to support customs and regulatory requirements for shipments to the United States and US territories.\r<br />\r<br />***Note:** This field is applicable to shipments destined for the United States and US territories.*",
             "nullable": true
+          },
+          "EUDRReferenceType": {
+            "maxLength": 4,
+            "pattern": "^[a-zA-Z0-9]*$",
+            "type": "string",
+            "description": "Specifies the type of EUDR reference applicable to the shipment item.\r<br />\r<br />Accepted values are the following: <br />\r<br />• **DDS** - Used when providing a Due Diligence Statement reference, including a DDS Reference Number, Conventional DDS Reference Number, or Simplified Declaration Identifier (SDI).\r<br />• **TAR** - Used when providing an EUDR TARIC document code or exemption code that identifies the applicable customs declaration case.",
+            "nullable": true
+          },
+          "EUDRReferenceValue": {
+            "maxLength": 50,
+            "pattern": "^[a-zA-Z0-9]*$",
+            "type": "string",
+            "description": "Specifies the EUDR reference value applicable to the shipment item and associated with the selected **EUDRReferenceType**.\r<br />\r<br />When populating this field, consider the following: <br />\r<br />• If **EUDRReferenceType** is set to **DDS**, provide a DDS Reference Number, Conventional DDS Reference Number, or Simplified Declaration Identifier (SDI).\r<br />• If **EUDRReferenceType** is set to **TAR**, provide a TARIC Document Code or exemption code required for the customs declaration.",
+            "nullable": true,
+            "example": "99EU9999999999"
           },
           "SupplementaryUnits": {
             "maximum": 10000000000000000,
