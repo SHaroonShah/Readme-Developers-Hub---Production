@@ -97,7 +97,7 @@
                       "DepotNumber": "0522",
                       "NotificationLanguage": "English",
                       "LastUpdatedBy": "User A",
-                      "LastUpdatedDateUtc": "2026-11-03T08:49:36.662Z"
+                      "LastUpdatedDateUtc": "2026-12-09T09:22:00.801Z"
                     },
                     {
                       "ShippingAccountId": "46d58272-5f6a-405d-a947-c46c9caea56f",
@@ -113,7 +113,7 @@
                       "DepotNumber": "2141",
                       "NotificationLanguage": "Dutch",
                       "LastUpdatedBy": "User B",
-                      "LastUpdatedDateUtc": "2026-11-03T08:49:36.662Z"
+                      "LastUpdatedDateUtc": "2026-12-09T09:22:00.801Z"
                     }
                   ],
                   "TotalCount": 2
@@ -271,7 +271,7 @@
                   "DepotNumber": "0522",
                   "NotificationLanguage": "English",
                   "LastUpdatedBy": "User A",
-                  "LastUpdatedDateUtc": "2026-11-03T08:49:36.797Z"
+                  "LastUpdatedDateUtc": "2026-12-09T09:22:00.927Z"
                 }
               }
             }
@@ -648,13 +648,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "327",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "ba613209-4192-4fec-9d70-fa1a70cbd7d5",
+                      "ShippingAccountId": "a68e57a2-dd23-45f2-97be-acc444390091",
                       "Reference1": "OrderRef56",
                       "Address": {
                         "ContactEmail": "email@server.com",
@@ -705,7 +705,7 @@
                       "ContentType": "NDX",
                       "ServiceCode": "327",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
@@ -713,8 +713,8 @@
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "a5c92b99-9ef7-4815-88fc-4c026e7aa6e6",
-                      "ShippingLocationId": "eacaf132-df94-402e-b329-3ff738891bfb",
+                      "ShippingAccountId": "32045d6a-9ded-43b9-a36d-6f787f39f56d",
+                      "ShippingLocationId": "c4d2c5c9-cbb2-49f0-831b-f30b3145352a",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -792,14 +792,14 @@
                       "ServiceCode": "327",
                       "DescriptionOfGoods": "Clothes",
                       "BusinessTransactionType": "B2C",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "d27cac9b-bf90-43eb-8fb7-ae57d49227b6",
+                      "ShippingAccountId": "62b440ab-5292-4206-82d4-314a0856fc43",
                       "Reference1": "OrderRef56",
                       "Reference2": "OrderRef57",
                       "EoriNumber": "GB12345",
@@ -880,7 +880,7 @@
                       "ServiceCode": "327",
                       "DescriptionOfGoods": "Clothes",
                       "BusinessTransactionType": "B2C",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
@@ -888,8 +888,8 @@
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "bf401de6-53d6-41da-bf86-bf1aa617061c",
-                      "ShippingLocationId": "4583b9da-6258-4f88-8a3c-29ed9e32e9f5",
+                      "ShippingAccountId": "4b865aab-b353-4c54-b705-47cc424d2f26",
+                      "ShippingLocationId": "5898d4b4-f6c6-4c3f-8ff8-15ed48610e5c",
                       "Reference1": "OrderRef56",
                       "Reference2": "OrderRef57",
                       "DepartmentNumber": "0123456789",
@@ -947,7 +947,9 @@
                         "CountryOfOrigin": "CN",
                         "ManufactureProductId": "5449000000996",
                         "StandardisedProductId": "4006381333931",
-                        "PGAReferenceNumber": "FDA-PN-0001234567"
+                        "PGAReferenceNumber": "FDA-PN-0001234567",
+                        "EUDRReferenceType": "DDS",
+                        "EUDRReferenceValue": "99EU9999999999"
                       },
                       {
                         "SkuCode": "SKU456",
@@ -960,7 +962,9 @@
                         "CountryOfOrigin": "CN",
                         "ManufactureProductId": "5449000000997",
                         "StandardisedProductId": "4006381333932",
-                        "PGAReferenceNumber": "FDA-PN-0001234567"
+                        "PGAReferenceNumber": "FDA-PN-0001234567",
+                        "EUDRReferenceType": "DDS",
+                        "EUDRReferenceValue": "99EU9999999999"
                       }
                     ],
                     "Customs": {
@@ -972,7 +976,7 @@
                       "OtherCharges": 32,
                       "QuotedLandedCost": 82.74,
                       "InvoiceNumber": "INV-12345",
-                      "InvoiceDate": "2026-11-03",
+                      "InvoiceDate": "2026-12-09",
                       "ExportLicenceRequired": false,
                       "Airn": "231.002.999-00"
                     },
@@ -1000,12 +1004,12 @@
                       "ContentType": "NDX",
                       "ServiceCode": "327",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "5b36f194-dfec-4935-a337-832ccb93fe50",
+                      "ShippingAccountId": "3b7c94f5-6ce9-4393-916f-a536f61324ce",
                       "Reference1": "OrderRef56",
                       "Reference2": "OrderRef57",
                       "Address": {
@@ -1046,7 +1050,7 @@
                     "value": {
                       "Packages": [
                         {
-                          "ShipmentId": "bf17590b-09ad-4a00-a629-4908c2d9360d",
+                          "ShipmentId": "cc6b8af2-f9bd-469d-b5ac-61869a010b67",
                           "PackageOccurrence": 1
                         }
                       ],
@@ -1057,7 +1061,7 @@
                     "value": {
                       "Packages": [
                         {
-                          "ShipmentId": "36b8f536-2ffb-4f93-ad4b-c48347780c95",
+                          "ShipmentId": "a46ee075-0b2f-4ce6-a710-8fea09606a5f",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "H03TCA0000000118",
                           "CarrierTrackingUrl": "https://www.dpdgroup.com/nl/mydpd/my-parcels/search?lang=en&parcelNumber=H03TCA0000000118"
@@ -1072,7 +1076,7 @@
                       "LabelFormat": "Pdf",
                       "Packages": [
                         {
-                          "ShipmentId": "c9fe5d16-7b42-484e-bf2f-305576a08389",
+                          "ShipmentId": "65a586f8-f05c-40f6-a7a5-bca1661c6c51",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "H03TCA0000000118",
                           "CarrierTrackingUrl": "https://www.dpdgroup.com/nl/mydpd/my-parcels/search?lang=en&parcelNumber=H03TCA0000000118"
@@ -1087,7 +1091,7 @@
                       "LabelFormat": "Zpl203Dpi",
                       "Packages": [
                         {
-                          "ShipmentId": "8b76c02a-5c47-4db3-bc22-32f0d38f7449",
+                          "ShipmentId": "51f42a62-2fe6-4172-82f8-0de74ca35975",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "H03TCA0000000118",
                           "CarrierTrackingUrl": "https://www.dpdgroup.com/nl/mydpd/my-parcels/search?lang=en&parcelNumber=H03TCA0000000118"
@@ -1102,7 +1106,7 @@
                       "LabelFormat": "Zpl300Dpi",
                       "Packages": [
                         {
-                          "ShipmentId": "1fb988f5-ee68-4162-8992-4ea078c610e4",
+                          "ShipmentId": "6c6f1a53-a671-423e-9b7c-5148a31a7851",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "H03TCA0000000118",
                           "CarrierTrackingUrl": "https://www.dpdgroup.com/nl/mydpd/my-parcels/search?lang=en&parcelNumber=H03TCA0000000118"
@@ -1117,7 +1121,7 @@
                       "LabelFormat": "Qrcode",
                       "Packages": [
                         {
-                          "ShipmentId": "a838cd95-b1ff-42c0-9bd1-83979ad8ef73",
+                          "ShipmentId": "8aa35024-15f3-4d93-bbc5-c8ff0144f886",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "H03TCA0000000118",
                           "CarrierTrackingUrl": "https://www.dpdgroup.com/nl/mydpd/my-parcels/search?lang=en&parcelNumber=H03TCA0000000118"
@@ -1132,7 +1136,7 @@
                       "LabelFormat": "QrcodeAndPdf",
                       "Packages": [
                         {
-                          "ShipmentId": "13d4a011-89ae-4841-b38b-cbb4925532b5",
+                          "ShipmentId": "bb036d17-e846-4f08-993b-19cfc650be56",
                           "PackageOccurrence": 1,
                           "TrackingNumber": "H03TCA0000000118",
                           "CarrierTrackingUrl": "https://www.dpdgroup.com/nl/mydpd/my-parcels/search?lang=en&parcelNumber=H03TCA0000000118"
@@ -1212,13 +1216,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "327",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "7a1dfb3a-61d1-4cbb-9708-d80ba96d7c39",
+                      "ShippingAccountId": "15c8489e-1923-4ca3-bb17-30e2bc4a00cf",
                       "Reference1": "OrderRef56",
                       "Address": {
                         "ContactEmail": "email@server.com",
@@ -1269,7 +1273,7 @@
                       "ContentType": "NDX",
                       "ServiceCode": "327",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
@@ -1277,8 +1281,8 @@
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "91c252c0-2319-405d-9ca8-92e65a5d43c3",
-                      "ShippingLocationId": "1a391578-9df7-4d4d-bd57-f0c37813a7cd",
+                      "ShippingAccountId": "b187f446-bba1-4dfb-be1e-d148652830ff",
+                      "ShippingLocationId": "76ab7c29-9905-409b-8735-4c14b5ac87c6",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -1356,14 +1360,14 @@
                       "ServiceCode": "327",
                       "DescriptionOfGoods": "Clothes",
                       "BusinessTransactionType": "B2C",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "71d35bd3-a455-4dc9-8e42-62c70e67aa77",
+                      "ShippingAccountId": "fe81f0a9-85c5-41bc-82fb-36b1a717b5b2",
                       "Reference1": "OrderRef56",
                       "Reference2": "OrderRef57",
                       "EoriNumber": "GB12345",
@@ -1444,7 +1448,7 @@
                       "ServiceCode": "327",
                       "DescriptionOfGoods": "Clothes",
                       "BusinessTransactionType": "B2C",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
@@ -1452,8 +1456,8 @@
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "6aa376c8-4603-426f-ae93-af001f673131",
-                      "ShippingLocationId": "087e5a54-ad6f-4e99-84f1-aa72d22318d5",
+                      "ShippingAccountId": "d241553a-9c5f-4217-9813-5e647a45bf17",
+                      "ShippingLocationId": "fff4325d-758d-4391-9b15-290ff282cb59",
                       "Reference1": "OrderRef56",
                       "Reference2": "OrderRef57",
                       "DepartmentNumber": "0123456789",
@@ -1511,7 +1515,9 @@
                         "CountryOfOrigin": "CN",
                         "ManufactureProductId": "5449000000996",
                         "StandardisedProductId": "4006381333931",
-                        "PGAReferenceNumber": "FDA-PN-0001234567"
+                        "PGAReferenceNumber": "FDA-PN-0001234567",
+                        "EUDRReferenceType": "DDS",
+                        "EUDRReferenceValue": "99EU9999999999"
                       },
                       {
                         "SkuCode": "SKU456",
@@ -1524,7 +1530,9 @@
                         "CountryOfOrigin": "CN",
                         "ManufactureProductId": "5449000000997",
                         "StandardisedProductId": "4006381333932",
-                        "PGAReferenceNumber": "FDA-PN-0001234567"
+                        "PGAReferenceNumber": "FDA-PN-0001234567",
+                        "EUDRReferenceType": "DDS",
+                        "EUDRReferenceValue": "99EU9999999999"
                       }
                     ],
                     "Customs": {
@@ -1536,7 +1544,7 @@
                       "OtherCharges": 32,
                       "QuotedLandedCost": 82.74,
                       "InvoiceNumber": "INV-12345",
-                      "InvoiceDate": "2026-11-03",
+                      "InvoiceDate": "2026-12-09",
                       "ExportLicenceRequired": false,
                       "Airn": "231.002.999-00"
                     },
@@ -1564,12 +1572,12 @@
                       "ContentType": "NDX",
                       "ServiceCode": "327",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "bdac7dda-9214-47d7-8413-5ead08a1d013",
+                      "ShippingAccountId": "c01fe52e-4d6b-4b88-b418-2ea5612c00f1",
                       "Reference1": "OrderRef56",
                       "Reference2": "OrderRef57",
                       "Address": {
@@ -1606,7 +1614,7 @@
                   "$ref": "#/components/schemas/CreateShipmentViaWebhookResponse"
                 },
                 "example": {
-                  "RequestId": "6a054615-6a97-40e1-abc2-538dfc26fa55"
+                  "RequestId": "5a52d89b-f24b-4e5e-98ec-6183d6acdd8e"
                 }
               }
             }
@@ -1695,7 +1703,7 @@
                 "examples": {
                   "PDF": {
                     "value": {
-                      "ShipmentId": "d382b1b7-5bcb-4bc7-8433-4ec393f3b1e1",
+                      "ShipmentId": "dce4fd02-540b-427f-a4a8-2243872cd90d",
                       "TrackingNumber": "H03TCA0000000118",
                       "CarrierTrackingUrl": "https://www.dpdgroup.com/nl/mydpd/my-parcels/search?lang=en&parcelNumber=H03TCA0000000118",
                       "Label": "JVBERi0xLjQKJeLjz9MKMSAwI.....T4+CnN0YXJ0eHJlZgo0MTQ5OAolJUVPRgo=",
@@ -1704,7 +1712,7 @@
                   },
                   "ZPL203DPI": {
                     "value": {
-                      "ShipmentId": "0ce90337-aa0f-41b1-b1dc-18252a5fcac0",
+                      "ShipmentId": "0366f236-2d82-4838-aa34-63c200c3bea4",
                       "TrackingNumber": "H03TCA0000000118",
                       "CarrierTrackingUrl": "https://www.dpdgroup.com/nl/mydpd/my-parcels/search?lang=en&parcelNumber=H03TCA0000000118",
                       "Label": "XlhBXlBPTl5QUTEsMCwwLE5eT.....DcyMyAxNTIxIDQzMjggNTI4UV5GU15YWg==",
@@ -1713,7 +1721,7 @@
                   },
                   "ZPL300DPI": {
                     "value": {
-                      "ShipmentId": "dc17ccff-aaa9-4ae2-a1b5-e7d450dd2e9d",
+                      "ShipmentId": "3ec33180-9f21-4c06-947f-12393db36a1d",
                       "TrackingNumber": "H03TCA0000000118",
                       "CarrierTrackingUrl": "https://www.dpdgroup.com/nl/mydpd/my-parcels/search?lang=en&parcelNumber=H03TCA0000000118",
                       "Label": "XlhBXlBPTl5QUTEsMCwwLE5eT.....DcyMyAxNTIxIDUzMjggNTI4RF5GU15YWg==",
@@ -1722,7 +1730,7 @@
                   },
                   "QRCode": {
                     "value": {
-                      "ShipmentId": "35711ab9-0074-427e-9bb0-09d61dd1b902",
+                      "ShipmentId": "e90e9d1a-78b1-40a8-9aae-956fd6cada04",
                       "TrackingNumber": "H03TCA0000000118",
                       "CarrierTrackingUrl": "https://www.dpdgroup.com/nl/mydpd/my-parcels/search?lang=en&parcelNumber=H03TCA0000000118",
                       "Label": "iVBORw0KGgoAAAANSUhEUgAAB.....XRFWHRQaXhlbFVuaXRzAG1ldGVyc5RC83Y=",
@@ -1731,7 +1739,7 @@
                   },
                   "QRCodeAndPDF": {
                     "value": {
-                      "ShipmentId": "65f64f76-1114-4516-819f-e28447d9684f",
+                      "ShipmentId": "259403f6-4652-4f48-80fb-5333ee96e2df",
                       "TrackingNumber": "H03TCA0000000118",
                       "CarrierTrackingUrl": "https://www.dpdgroup.com/nl/mydpd/my-parcels/search?lang=en&parcelNumber=H03TCA0000000118",
                       "Label": "JVBERi0xLjQKJdP0zOEKMSAwI.....jAKc3RhcnR4cmVmCjEyNjE5MAolJUVPRgo=",
@@ -3016,6 +3024,21 @@
             "type": "string",
             "description": "The Partner Government Agency (PGA) reference number associated with the item, used to support customs and regulatory requirements for shipments to the United States and US territories.\r<br />\r<br />***Note:** This field is applicable to shipments destined for the United States and US territories.*",
             "nullable": true
+          },
+          "EUDRReferenceType": {
+            "maxLength": 4,
+            "pattern": "^[a-zA-Z0-9]*$",
+            "type": "string",
+            "description": "Specifies the type of EUDR reference applicable to the shipment item.\r<br />\r<br />Accepted values are the following: <br />\r<br />• **DDS** - Used when providing a Due Diligence Statement reference, including a DDS Reference Number, Conventional DDS Reference Number, or Simplified Declaration Identifier (SDI).\r<br />• **TAR** - Used when providing an EUDR TARIC document code or exemption code that identifies the applicable customs declaration case.",
+            "nullable": true
+          },
+          "EUDRReferenceValue": {
+            "maxLength": 50,
+            "pattern": "^[a-zA-Z0-9]*$",
+            "type": "string",
+            "description": "Specifies the EUDR reference value applicable to the shipment item and associated with the selected **EUDRReferenceType**.\r<br />\r<br />When populating this field, consider the following: <br />\r<br />• If **EUDRReferenceType** is set to **DDS**, provide a DDS Reference Number, Conventional DDS Reference Number, or Simplified Declaration Identifier (SDI).\r<br />• If **EUDRReferenceType** is set to **TAR**, provide a TARIC Document Code or exemption code required for the customs declaration.",
+            "nullable": true,
+            "example": "99EU9999999999"
           },
           "SupplementaryUnits": {
             "maximum": 10000000000000000,
