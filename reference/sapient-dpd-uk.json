@@ -601,8 +601,8 @@
                       "CurrencyCode": "GBP"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "098b7813-f172-4d82-bea9-719acec4bb0b",
-                      "ShippingLocationId": "834dfe1d-272a-458e-b149-ff584c684762",
+                      "ShippingAccountId": "8fe8f46a-807e-462c-8b45-a4ff88c81a46",
+                      "ShippingLocationId": "12c3934d-2837-45b8-af75-7746cffcb2bc",
                       "Reference1": "OrderRef56"
                     },
                     "Destination": {
@@ -648,15 +648,15 @@
                       "ContentType": "NDX",
                       "ServiceCode": "11",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "a2eb4470-1988-4183-9bff-d3f9ed0c53bf",
-                      "ShippingLocationId": "030fe50d-1477-4c06-b108-5b2cf4fbb8fe",
+                      "ShippingAccountId": "4117c5fe-16bf-4057-89a3-16711ef60ccd",
+                      "ShippingLocationId": "410fee44-ea3a-4da5-ac87-549c86d5cace",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -746,13 +746,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "50",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "e02e852e-86ac-45a8-85ac-8829d68f102c",
-                      "ShippingLocationId": "c4da8386-1015-4a6b-b256-76accde530ad",
+                      "ShippingAccountId": "58299f1c-72ac-4c6b-be28-aa849bc02738",
+                      "ShippingLocationId": "699f990c-fd16-4645-ba3e-2c21b9727753",
                       "Reference1": "OrderRef56",
                       "EoriNumber": "GB12345",
                       "VatNumber": "GB12345"
@@ -828,15 +828,15 @@
                       "ContentType": "NDX",
                       "ServiceCode": "50",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "3960561b-f616-4077-852b-9906e67a88c2",
-                      "ShippingLocationId": "2979ef4a-2508-43d9-a823-3bdaedac4fac",
+                      "ShippingAccountId": "358a016e-2fe1-4823-a42d-15704c4aa393",
+                      "ShippingLocationId": "9abf74e1-fa81-4539-86c7-0f4e63819b96",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -894,7 +894,9 @@
                         "CountryOfOrigin": "CN",
                         "ManufactureProductId": "5449000000990",
                         "StandardisedProductId": "4006381333930",
-                        "PGAReferenceNumber": "FDA-PN-0001234567"
+                        "PGAReferenceNumber": "FDA-PN-0001234567",
+                        "EUDRReferenceType": "DDS",
+                        "EUDRReferenceValue": "99EU9999999999"
                       },
                       {
                         "SkuCode": "SKU456",
@@ -908,7 +910,9 @@
                         "CountryOfOrigin": "CN",
                         "ManufactureProductId": "5449000000991",
                         "StandardisedProductId": "4006381333931",
-                        "PGAReferenceNumber": "FDA-PN-0001234567"
+                        "PGAReferenceNumber": "FDA-PN-0001234567",
+                        "EUDRReferenceType": "DDS",
+                        "EUDRReferenceValue": "99EU9999999999"
                       }
                     ],
                     "Customs": {
@@ -920,7 +924,7 @@
                       "OtherCharges": 32,
                       "QuotedLandedCost": 82.74,
                       "InvoiceNumber": "INV-12345",
-                      "InvoiceDate": "2026-11-03",
+                      "InvoiceDate": "2026-12-09",
                       "ExportLicenceRequired": false,
                       "Airn": "231.002.999-00"
                     },
@@ -948,12 +952,12 @@
                       "ContentType": "NDX",
                       "ServiceCode": "SMHER24",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "3e7cfff7-68cf-4aa1-97bc-f0ac3a351425",
+                      "ShippingAccountId": "b19ae082-3c7f-4432-bf79-606970f65dcd",
                       "Reference1": "OrderRef56",
                       "Address": {
                         "AddressId": "John Brown Default"
@@ -991,7 +995,7 @@
                 "examples": {
                   "Create": {
                     "value": {
-                      "ConsignmentShipmentId": "73f04d89-13d4-4ea5-9db7-195ac6d3d192",
+                      "ConsignmentShipmentId": "fe7dbf24-8d05-41e2-bdc8-c20e640910f7",
                       "Packages": [
                         {
                           "CarrierDetails": {
@@ -1004,7 +1008,7 @@
                   },
                   "Allocate": {
                     "value": {
-                      "ConsignmentShipmentId": "72d62a35-644e-432b-9a1d-70cd95475f65",
+                      "ConsignmentShipmentId": "6b945df6-8ab9-480c-8242-cea271fd34c8",
                       "ConsignmentTrackingNumber": "12345678901234",
                       "ConsignmentCarrierTrackingUrl": "https://track.dpd.co.uk/search?reference=12345678901234",
                       "Packages": [
@@ -1021,7 +1025,7 @@
                   },
                   "Process - PDF": {
                     "value": {
-                      "ConsignmentShipmentId": "fa83f051-d05e-4c2f-982f-6f9306eaf01b",
+                      "ConsignmentShipmentId": "9c0eb31a-73c0-498b-92c6-f0d891c3d105",
                       "ConsignmentTrackingNumber": "12345678901234",
                       "ConsignmentCarrierTrackingUrl": "https://track.dpd.co.uk/search?reference=12345678901234",
                       "Labels": "jVBERw0KGgoAAAANSUhEUgAA.....A4QAAAXcCAYAAAB6Q0CbAAAAAXNSR0IArs4",
@@ -1113,8 +1117,8 @@
                       "CurrencyCode": "GBP"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "4f05df2c-e149-4aa9-b43f-5696efec773e",
-                      "ShippingLocationId": "9b4ea649-15de-4274-b1bd-11163f8d9ac5",
+                      "ShippingAccountId": "eba6b4a3-c83c-42aa-b479-784d86bb68a5",
+                      "ShippingLocationId": "4d7def4c-f308-4372-80e7-776dc1a2ee9b",
                       "Reference1": "OrderRef56"
                     },
                     "Destination": {
@@ -1160,15 +1164,15 @@
                       "ContentType": "NDX",
                       "ServiceCode": "11",
                       "DescriptionOfGoods": "Clothing",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "1ad6d4bb-f1fb-4136-9bc6-2d04b6196f4a",
-                      "ShippingLocationId": "5aad76b3-9f5e-4ef9-990c-aa8cda51c459",
+                      "ShippingAccountId": "2940da53-c177-45b8-88ce-4b62e939bf42",
+                      "ShippingLocationId": "3b7432d9-f9b6-4210-aa6e-51dc7d2c971f",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -1258,13 +1262,13 @@
                       "ContentType": "NDX",
                       "ServiceCode": "50",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "0ecf23a9-8521-42c6-8def-4dcdade76888",
-                      "ShippingLocationId": "3f1b42ba-9a22-4268-bc43-c55e119711b4",
+                      "ShippingAccountId": "85268bde-1e4a-4a84-849f-0c35da662002",
+                      "ShippingLocationId": "46be2a80-9773-4b7f-aad9-31481a4edfb5",
                       "Reference1": "OrderRef56",
                       "EoriNumber": "GB12345",
                       "VatNumber": "GB12345"
@@ -1340,15 +1344,15 @@
                       "ContentType": "NDX",
                       "ServiceCode": "50",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "DeclaredWeight": 1.5,
                       "CurrencyCode": "GBP",
                       "WeightUnitOfMeasure": "KG",
                       "ContainerId": "South East"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "8578817d-34d9-4c77-9db0-c16471e7c34a",
-                      "ShippingLocationId": "2f883a7a-f6a1-4b4b-9819-906d64d14469",
+                      "ShippingAccountId": "9a9e9e02-4f3b-49f2-ac98-c738676eaefa",
+                      "ShippingLocationId": "b518c6be-6595-4e57-b05b-afa6af7c120c",
                       "Reference1": "OrderRef56",
                       "DepartmentNumber": "0123456789",
                       "EoriNumber": "GB213456789000",
@@ -1406,7 +1410,9 @@
                         "CountryOfOrigin": "CN",
                         "ManufactureProductId": "5449000000990",
                         "StandardisedProductId": "4006381333930",
-                        "PGAReferenceNumber": "FDA-PN-0001234567"
+                        "PGAReferenceNumber": "FDA-PN-0001234567",
+                        "EUDRReferenceType": "DDS",
+                        "EUDRReferenceValue": "99EU9999999999"
                       },
                       {
                         "SkuCode": "SKU456",
@@ -1420,7 +1426,9 @@
                         "CountryOfOrigin": "CN",
                         "ManufactureProductId": "5449000000991",
                         "StandardisedProductId": "4006381333931",
-                        "PGAReferenceNumber": "FDA-PN-0001234567"
+                        "PGAReferenceNumber": "FDA-PN-0001234567",
+                        "EUDRReferenceType": "DDS",
+                        "EUDRReferenceValue": "99EU9999999999"
                       }
                     ],
                     "Customs": {
@@ -1432,7 +1440,7 @@
                       "OtherCharges": 32,
                       "QuotedLandedCost": 82.74,
                       "InvoiceNumber": "INV-12345",
-                      "InvoiceDate": "2026-11-03",
+                      "InvoiceDate": "2026-12-09",
                       "ExportLicenceRequired": false,
                       "Airn": "231.002.999-00"
                     },
@@ -1460,12 +1468,12 @@
                       "ContentType": "NDX",
                       "ServiceCode": "SMHER24",
                       "DescriptionOfGoods": "Clothes",
-                      "ShipmentDate": "2026-11-03",
+                      "ShipmentDate": "2026-12-09",
                       "WeightUnitOfMeasure": "KG",
                       "DimensionsUnitOfMeasure": "CM"
                     },
                     "Shipper": {
-                      "ShippingAccountId": "a186342c-1235-4d5f-981e-234cc5369336",
+                      "ShippingAccountId": "788a44d6-abdf-4621-95f5-0f235476e8e0",
                       "Reference1": "OrderRef56",
                       "Address": {
                         "AddressId": "John Brown Default"
@@ -1501,7 +1509,7 @@
                   "$ref": "#/components/schemas/CreateShipmentViaWebhookResponse"
                 },
                 "example": {
-                  "RequestId": "912b4ed8-911b-418f-b909-ca4bd9ae6e49"
+                  "RequestId": "7d8e2e35-66a8-4312-8e8a-f00a6a15fd43"
                 }
               }
             }
@@ -1590,7 +1598,7 @@
                 "examples": {
                   "PDF": {
                     "value": {
-                      "ShipmentId": "f66c244a-df04-4e4d-88b2-5b8ea173d081",
+                      "ShipmentId": "a0e3ddf0-afe1-450f-9904-291f1db3ab1c",
                       "TrackingNumber": "12345678901234",
                       "CarrierTrackingUrl": "https://track.dpd.co.uk/search?reference=12345678901234",
                       "Label": "jVBERw0KGgoAAAANSUhEUgAA.....A4QAAAXcCAYAAAB6Q0CbAAAAAXNSR0IArs4",
@@ -2729,6 +2737,21 @@
             "type": "string",
             "description": "The Partner Government Agency (PGA) reference number associated with the item, used to support customs and regulatory requirements for shipments to the United States and US territories.\r<br />\r<br />***Note:** This field is applicable to shipments destined for the United States and US territories.*",
             "nullable": true
+          },
+          "EUDRReferenceType": {
+            "maxLength": 4,
+            "pattern": "^[a-zA-Z0-9]*$",
+            "type": "string",
+            "description": "Specifies the type of EUDR reference applicable to the shipment item.\r<br />\r<br />Accepted values are the following: <br />\r<br />• **DDS** - Used when providing a Due Diligence Statement reference, including a DDS Reference Number, Conventional DDS Reference Number, or Simplified Declaration Identifier (SDI).\r<br />• **TAR** - Used when providing an EUDR TARIC document code or exemption code that identifies the applicable customs declaration case.",
+            "nullable": true
+          },
+          "EUDRReferenceValue": {
+            "maxLength": 50,
+            "pattern": "^[a-zA-Z0-9]*$",
+            "type": "string",
+            "description": "Specifies the EUDR reference value applicable to the shipment item and associated with the selected **EUDRReferenceType**.\r<br />\r<br />When populating this field, consider the following: <br />\r<br />• If **EUDRReferenceType** is set to **DDS**, provide a DDS Reference Number, Conventional DDS Reference Number, or Simplified Declaration Identifier (SDI).\r<br />• If **EUDRReferenceType** is set to **TAR**, provide a TARIC Document Code or exemption code required for the customs declaration.",
+            "nullable": true,
+            "example": "99EU9999999999"
           },
           "SupplementaryUnits": {
             "maximum": 10000000000000000,
